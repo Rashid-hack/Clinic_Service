@@ -27,6 +27,9 @@ public class ClinicService {
         while (it.hasNext()) {
             System.out.println(it.next());
         }
+        if (waitingPatients.isEmpty()){
+            System.out.println("Növbə boşdur!");
+        }
     }
 
     public void showSortedById() {
